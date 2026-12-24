@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\semister5\\c sharp\\lessons\\CRUD_CA242\\",
+  "WorkspaceRootPath": "C:\\c#_practice\\c#_one_practice\\CRUD_CA242\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{833F7D1A-B7B2-4D84-855B-60D960073121}|CRUD_CA242.csproj|d:\\semister5\\c sharp\\lessons\\crud_ca242\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{833F7D1A-B7B2-4D84-855B-60D960073121}|CRUD_CA242.csproj|c:\\c#_practice\\c#_one_practice\\crud_ca242\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{833F7D1A-B7B2-4D84-855B-60D960073121}|CRUD_CA242.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{833F7D1A-B7B2-4D84-855B-60D960073121}|CRUD_CA242.csproj|D:\\semister5\\c sharp\\lessons\\CRUD_CA242\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{833F7D1A-B7B2-4D84-855B-60D960073121}|CRUD_CA242.csproj|C:\\c#_practice\\c#_one_practice\\CRUD_CA242\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{833F7D1A-B7B2-4D84-855B-60D960073121}|CRUD_CA242.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -24,9 +24,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\semister5\\c sharp\\lessons\\CRUD_CA242\\Form1.cs",
+              "DocumentMoniker": "C:\\c#_practice\\c#_one_practice\\CRUD_CA242\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "D:\\semister5\\c sharp\\lessons\\CRUD_CA242\\Form1.cs [Design]",
+              "ToolTip": "C:\\c#_practice\\c#_one_practice\\CRUD_CA242\\Form1.cs [Design]",
               "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T10:14:44.061Z",
@@ -37,11 +37,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs",
-              "DocumentMoniker": "D:\\semister5\\c sharp\\lessons\\CRUD_CA242\\Form1.cs",
+              "DocumentMoniker": "C:\\c#_practice\\c#_one_practice\\CRUD_CA242\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "D:\\semister5\\c sharp\\lessons\\CRUD_CA242\\Form1.cs",
+              "ToolTip": "C:\\c#_practice\\c#_one_practice\\CRUD_CA242\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAABYBAAAAAAAAAAAcwCYBAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAiwBAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T10:15:26.676Z",
               "IsPinned": true,
