@@ -44,6 +44,9 @@
             this.txtmobile = new System.Windows.Forms.TextBox();
             this.txtage = new System.Windows.Forms.TextBox();
             this.txtid = new System.Windows.Forms.TextBox();
+            this.listBox1 = new System.Windows.Forms.ListBox();
+            this.button2 = new System.Windows.Forms.Button();
+            this.button1 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -67,7 +70,7 @@
             dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dataGridView1.DefaultCellStyle = dataGridViewCellStyle2;
-            this.dataGridView1.Location = new System.Drawing.Point(127, 324);
+            this.dataGridView1.Location = new System.Drawing.Point(38, 370);
             this.dataGridView1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dataGridView1.Name = "dataGridView1";
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
@@ -82,11 +85,12 @@
             this.dataGridView1.RowTemplate.Height = 28;
             this.dataGridView1.Size = new System.Drawing.Size(633, 267);
             this.dataGridView1.TabIndex = 25;
+            this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             // 
             // btndelete
             // 
             this.btndelete.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btndelete.Location = new System.Drawing.Point(595, 244);
+            this.btndelete.Location = new System.Drawing.Point(506, 272);
             this.btndelete.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btndelete.Name = "btndelete";
             this.btndelete.Size = new System.Drawing.Size(117, 52);
@@ -98,7 +102,7 @@
             // btnupdate
             // 
             this.btnupdate.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnupdate.Location = new System.Drawing.Point(450, 244);
+            this.btnupdate.Location = new System.Drawing.Point(361, 272);
             this.btnupdate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnupdate.Name = "btnupdate";
             this.btnupdate.Size = new System.Drawing.Size(117, 52);
@@ -110,7 +114,7 @@
             // btnread
             // 
             this.btnread.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnread.Location = new System.Drawing.Point(127, 244);
+            this.btnread.Location = new System.Drawing.Point(38, 272);
             this.btnread.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnread.Name = "btnread";
             this.btnread.Size = new System.Drawing.Size(117, 52);
@@ -122,7 +126,7 @@
             // btnInsert
             // 
             this.btnInsert.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnInsert.Location = new System.Drawing.Point(267, 244);
+            this.btnInsert.Location = new System.Drawing.Point(178, 272);
             this.btnInsert.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnInsert.Name = "btnInsert";
             this.btnInsert.Size = new System.Drawing.Size(117, 52);
@@ -135,7 +139,7 @@
             // 
             this.NAME.AutoSize = true;
             this.NAME.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.NAME.Location = new System.Drawing.Point(178, 89);
+            this.NAME.Location = new System.Drawing.Point(43, 99);
             this.NAME.Name = "NAME";
             this.NAME.Size = new System.Drawing.Size(122, 22);
             this.NAME.TabIndex = 20;
@@ -145,7 +149,7 @@
             // 
             this.MOBILE.AutoSize = true;
             this.MOBILE.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.MOBILE.Location = new System.Drawing.Point(235, 190);
+            this.MOBILE.Location = new System.Drawing.Point(100, 200);
             this.MOBILE.Name = "MOBILE";
             this.MOBILE.Size = new System.Drawing.Size(65, 22);
             this.MOBILE.TabIndex = 19;
@@ -155,7 +159,7 @@
             // 
             this.AGE.AutoSize = true;
             this.AGE.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.AGE.Location = new System.Drawing.Point(258, 140);
+            this.AGE.Location = new System.Drawing.Point(123, 150);
             this.AGE.Name = "AGE";
             this.AGE.Size = new System.Drawing.Size(42, 22);
             this.AGE.TabIndex = 18;
@@ -165,7 +169,7 @@
             // 
             this.ID.AutoSize = true;
             this.ID.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ID.Location = new System.Drawing.Point(226, 39);
+            this.ID.Location = new System.Drawing.Point(91, 49);
             this.ID.Name = "ID";
             this.ID.Size = new System.Drawing.Size(74, 22);
             this.ID.TabIndex = 17;
@@ -174,7 +178,7 @@
             // txtfullname
             // 
             this.txtfullname.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtfullname.Location = new System.Drawing.Point(348, 72);
+            this.txtfullname.Location = new System.Drawing.Point(213, 82);
             this.txtfullname.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtfullname.Multiline = true;
             this.txtfullname.Name = "txtfullname";
@@ -184,7 +188,7 @@
             // txtmobile
             // 
             this.txtmobile.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtmobile.Location = new System.Drawing.Point(348, 176);
+            this.txtmobile.Location = new System.Drawing.Point(213, 186);
             this.txtmobile.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtmobile.Multiline = true;
             this.txtmobile.Name = "txtmobile";
@@ -194,7 +198,7 @@
             // txtage
             // 
             this.txtage.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtage.Location = new System.Drawing.Point(348, 124);
+            this.txtage.Location = new System.Drawing.Point(213, 134);
             this.txtage.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtage.Multiline = true;
             this.txtage.Name = "txtage";
@@ -204,18 +208,50 @@
             // txtid
             // 
             this.txtid.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtid.Location = new System.Drawing.Point(348, 20);
+            this.txtid.Location = new System.Drawing.Point(213, 30);
             this.txtid.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtid.Multiline = true;
             this.txtid.Name = "txtid";
             this.txtid.Size = new System.Drawing.Size(363, 40);
             this.txtid.TabIndex = 13;
             // 
+            // listBox1
+            // 
+            this.listBox1.FormattingEnabled = true;
+            this.listBox1.ItemHeight = 16;
+            this.listBox1.Location = new System.Drawing.Point(853, 30);
+            this.listBox1.Name = "listBox1";
+            this.listBox1.Size = new System.Drawing.Size(411, 436);
+            this.listBox1.TabIndex = 26;
+            // 
+            // button2
+            // 
+            this.button2.Location = new System.Drawing.Point(866, 498);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(152, 54);
+            this.button2.TabIndex = 27;
+            this.button2.Text = "sqldata reader";
+            this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
+            // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(1083, 490);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(144, 62);
+            this.button1.TabIndex = 28;
+            this.button1.Text = "Read (sqldata";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1055, 663);
+            this.ClientSize = new System.Drawing.Size(1388, 663);
+            this.Controls.Add(this.button1);
+            this.Controls.Add(this.button2);
+            this.Controls.Add(this.listBox1);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.btndelete);
             this.Controls.Add(this.btnupdate);
@@ -252,6 +288,9 @@
         private System.Windows.Forms.TextBox txtmobile;
         private System.Windows.Forms.TextBox txtage;
         private System.Windows.Forms.TextBox txtid;
+        private System.Windows.Forms.ListBox listBox1;
+        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button button1;
     }
 }
 

@@ -17,7 +17,7 @@ namespace CRUD_CA242
         {
             InitializeComponent();
         }
-
+        //prepare sqlconnection string//
 
         string constring = "Data Source =DESKTOP-1BCFL5J\\SQLEXPRESS ; " +
             "initial catalog= UNIVERSTY ;" + "integrated security= True;";
@@ -27,10 +27,8 @@ namespace CRUD_CA242
 
             try
             {
-                //dataGridView1.DataSource = dt;
-
-                //sql conection
-
+              
+                //sql conection//
 
                 SqlConnection conn = new SqlConnection(constring);
 
@@ -50,8 +48,7 @@ namespace CRUD_CA242
                 da.Fill(ds);
 
 
-                //display data using datagrade view//
-
+                //display data using data gride view//
 
                 dataGridView1.DataSource = ds.Tables[0];
             }
@@ -66,15 +63,11 @@ namespace CRUD_CA242
 
             try
             {
-
-
                 // Create SQL Connection
                 SqlConnection conn = new SqlConnection(constring);
 
                 // INSERT Query
                 string query = "insert into STUDNt values (@StdId, @Fullname, @Age, @MOBile)";
-
-
 
 
                 //sql command kow waxa lobahanhay conection in lafuro//
@@ -110,26 +103,25 @@ namespace CRUD_CA242
         private void btnupdate_Click(object sender, EventArgs e)
 
         {
-
+            //update -using connect mode//
             try
             {
-                //SqlConnection connection = new SqlConnection("Data Source=;initial catalog= UNIVERSTY ;" + "integrated security= True;");
-
+             
                 SqlConnection conn = new SqlConnection(constring);
 
-              
-            string query= "UPDATE STUDNt set  " +
-                        "Fullname = @Fullname, " +
-                         "Age =@Age," +
-                          "@MOBile= @MOBile"+
-                         "  where StdId= @StdId";
 
                 conn.Open();
 
-                //sdql commamd
+                string query = "UPDATE STUDNt set  " +
+                                "Fullname = @Fullname, " +
+                                 "Age =@Age," +
+                                  "@MOBile= @MOBile" +
+                                 "  where StdId= @StdId";
 
 
-                SqlCommand cmd = new SqlCommand(query, conn);   
+
+
+                SqlCommand cmd = new SqlCommand(query, conn);
                 //reding
                 cmd.Parameters.AddWithValue("@StdId", int.Parse(txtid.Text));
                 cmd.Parameters.AddWithValue("@Fullname", txtfullname.Text);
@@ -137,37 +129,32 @@ namespace CRUD_CA242
                 cmd.Parameters.AddWithValue("@MOBile", txtmobile.Text);
 
 
-                //exute query//
+                //create varible to check rows//
 
-                //cmd.ExecuteNonQuery();
-
-
-                //  Execute
-                int result = cmd.ExecuteNonQuery();
-
-                // Close Connection
-                conn.Close();
-
-                //  Check Result
-                if (result > 0)
+                int rows;
+                rows = cmd.ExecuteNonQuery();
+                if (rows > 0)
                 {
-                    MessageBox.Show("Update Successfully!");
 
-                    // Refresh DataGridView
-                    btnread_Click(sender, e);
+                    MessageBox.Show("Waa la cusbooneysiiyay xogtaan");
+
+
                 }
                 else
                 {
-                    MessageBox.Show("Student ID Not Found!");
+                    MessageBox.Show(" recor not found");
                 }
 
-
+                conn.Close();   
 
             }
-            catch (Exception ex) { 
-                MessageBox.Show(ex.Message);    
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+
+           
             
-            }
         }
 
         private void btndelete_Click(object sender, EventArgs e)
@@ -176,7 +163,6 @@ namespace CRUD_CA242
 
             try
             {
-
 
                 SqlConnection conn = new SqlConnection(constring);
 
@@ -192,22 +178,30 @@ namespace CRUD_CA242
 
 
                 //exute
-                int result = cmd.ExecuteNonQuery();
 
-                //close
-                conn.Close();
-
-                if (result > 0)
-                {
-                    MessageBox.Show("sucess updated");
-                    btnread_Click(sender, e);
+                int result;
+                result = cmd.ExecuteNonQuery();
 
 
+                if (result >0) {
+
+                    MessageBox.Show("delete walagu guleystay");
                 }
+            
                 else
                 {
-                    MessageBox.Show("id lama helin wali");
+
+                    MessageBox.Show("not found");
                 }
+
+                    //close
+                    conn.Close();
+
+             
+   
+
+
+              
 
             }
             catch (Exception ex)
@@ -215,6 +209,91 @@ namespace CRUD_CA242
             
               MessageBox.Show(ex.Message );     
             }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            //read sql data reader-using method open//
+
+            SqlConnection conn = new SqlConnection(constring);
+
+            conn.Open();
+
+
+            //prepare the query
+
+            string query = "select *from STUDNt";
+
+            //using  sqlcommand//
+
+            SqlCommand cmd = new SqlCommand(query, conn);
+
+            //using sqladabter- read//
+
+         SqlDataReader dr=cmd.ExecuteReader();
+
+
+            //using loop//
+            while (dr.Read()) 
+            {
+
+
+                listBox1.Items.Add(dr["Fullname"]);
+            }
+
+
+            ///colse connec //
+            ///
+            dr.Close();
+
+            conn.Close() ;  
+
+
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            SqlConnection conn = new SqlConnection(constring);
+            conn.Open();
+
+            string query = "select count(*) from STUDNt";
+
+            SqlCommand cmd=new SqlCommand(query, conn);
+
+            //creat variable  store total count//
+
+            int count;
+
+            ///assign vari//
+
+            count = (int)cmd.ExecuteScalar();
+
+            //display//
+
+            listBox1.Items.Add("total count is" + count);
+
+
+            conn.Close();
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            try
+            {
+
+                txtid.Text = dataGridView1.Rows[e.RowIndex].Cells["StdId"].Value.ToString();
+
+                txtfullname.Text = dataGridView1.Rows[e.RowIndex].Cells["Fullname"].Value.ToString();
+
+                txtage.Text = dataGridView1.Rows[e.RowIndex].Cells["Age"].Value.ToString();
+
+                txtmobile.Text = dataGridView1.Rows[e.RowIndex].Cells["MOBile"].Value.ToString();
+
+            }
+            catch (Exception ex) { 
+            }
+
         }
     }
 }
