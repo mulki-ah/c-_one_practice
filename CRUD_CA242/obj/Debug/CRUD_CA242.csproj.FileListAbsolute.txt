@@ -1,0 +1,11 @@
+D:\semister5\c sharp\lessons\CRUD_CA242\bin\Debug\CRUD_CA242.exe.config
+D:\semister5\c sharp\lessons\CRUD_CA242\bin\Debug\CRUD_CA242.exe
+D:\semister5\c sharp\lessons\CRUD_CA242\bin\Debug\CRUD_CA242.pdb
+D:\semister5\c sharp\lessons\CRUD_CA242\obj\Debug\CRUD_CA242.csproj.AssemblyReference.cache
+D:\semister5\c sharp\lessons\CRUD_CA242\obj\Debug\CRUD_CA242.Form1.resources
+D:\semister5\c sharp\lessons\CRUD_CA242\obj\Debug\CRUD_CA242.Properties.Resources.resources
+D:\semister5\c sharp\lessons\CRUD_CA242\obj\Debug\CRUD_CA242.csproj.GenerateResource.cache
+D:\semister5\c sharp\lessons\CRUD_CA242\obj\Debug\CRUD_CA242.csproj.CoreCompileInputs.cache
+D:\semister5\c sharp\lessons\CRUD_CA242\obj\Debug\CRUD_CA242.exe
+D:\semister5\c sharp\lessons\CRUD_CA242\obj\Debug\CRUD_CA242.pdb
+D:\semister5\c sharp\lessons\CRUD_CA242\obj\Debug\CRUD_CA242.exe.config
