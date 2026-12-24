@@ -129,7 +129,7 @@ namespace CRUD_CA242
                 cmd.Parameters.AddWithValue("@MOBile", txtmobile.Text);
 
 
-                //create varible to check rows//
+                //create variable to check rows//
 
                 int rows;
                 rows = cmd.ExecuteNonQuery();
@@ -142,7 +142,7 @@ namespace CRUD_CA242
                 }
                 else
                 {
-                    MessageBox.Show(" recor not found");
+                    MessageBox.Show(" record not found");
                 }
 
                 conn.Close();   
@@ -177,7 +177,7 @@ namespace CRUD_CA242
                 cmd.Parameters.AddWithValue("@StdId", int.Parse(txtid.Text));
 
 
-                //exute
+                //exute//
 
                 int result;
                 result = cmd.ExecuteNonQuery();
@@ -194,13 +194,8 @@ namespace CRUD_CA242
                     MessageBox.Show("not found");
                 }
 
-                    //close
-                    conn.Close();
-
-             
-   
-
-
+                //close
+                conn.Close();
               
 
             }
@@ -213,40 +208,49 @@ namespace CRUD_CA242
 
         private void button2_Click(object sender, EventArgs e)
         {
-            //read sql data reader-using method open//
 
-            SqlConnection conn = new SqlConnection(constring);
-
-            conn.Open();
-
-
-            //prepare the query
-
-            string query = "select *from STUDNt";
-
-            //using  sqlcommand//
-
-            SqlCommand cmd = new SqlCommand(query, conn);
-
-            //using sqladabter- read//
-
-         SqlDataReader dr=cmd.ExecuteReader();
-
-
-            //using loop//
-            while (dr.Read()) 
+            try
             {
+                //read sql data reader-using method open//
+
+                SqlConnection conn = new SqlConnection(constring);
+
+                conn.Open();
 
 
-                listBox1.Items.Add(dr["Fullname"]);
+                //prepare the query
+
+                string query = "select *from STUDNt";
+
+                //using  sqlCommand//
+
+                SqlCommand cmd = new SqlCommand(query, conn);
+
+                //using sqlAdapter- read//
+
+                SqlDataReader dr = cmd.ExecuteReader();
+
+
+                //using loop//
+                while (dr.Read())
+                {
+
+
+                    listBox1.Items.Add(dr["Fullname"]);
+                }
+
+
+                ///close connections //
+                ///
+                dr.Close();
+
+                conn.Close();
             }
-
-
-            ///colse connec //
-            ///
-            dr.Close();
-
-            conn.Close() ;  
+            catch (Exception ex) 
+            {
+                MessageBox.Show(ex.Message);
+            }
+           
 
 
 
@@ -261,11 +265,11 @@ namespace CRUD_CA242
 
             SqlCommand cmd=new SqlCommand(query, conn);
 
-            //creat variable  store total count//
+            //create variable  store total count//
 
             int count;
 
-            ///assign vari//
+            ///assign variable//
 
             count = (int)cmd.ExecuteScalar();
 
@@ -291,9 +295,12 @@ namespace CRUD_CA242
                 txtmobile.Text = dataGridView1.Rows[e.RowIndex].Cells["MOBile"].Value.ToString();
 
             }
-            catch (Exception ex) { 
-            }
+            catch (Exception ex) 
+            { 
 
+                MessageBox.Show(ex.Message);
+            }
+            
         }
     }
 }
