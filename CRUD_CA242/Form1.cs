@@ -115,55 +115,39 @@ namespace CRUD_CA242
             {
                 //SqlConnection connection = new SqlConnection("Data Source=;initial catalog= UNIVERSTY ;" + "integrated security= True;");
 
-                SqlConnection conn = new SqlConnection(constring);
+                            SqlConnection conn = new SqlConnection(constring);
 
-              
-            string query= "UPDATE STUDNt set  " +
-                        "Fullname = @Fullname, " +
-                         "Age =@Age," +
-                          "@MOBile= @MOBile"+
-                         "  where StdId= @StdId";
+   
+                                   string query= "UPDATE STUDNt set  " +
+                                  "Fullname = @Fullname, " +
+                                   "Age =@Age," +
+                                  "@MOBile= @MOBile"+
+                                "  where StdId= @StdId";
 
-                conn.Open();
+                                       conn.Open();
 
-                //sdql commamd
-
-
-                SqlCommand cmd = new SqlCommand(query, conn);   
-                //reding
-                cmd.Parameters.AddWithValue("@StdId", int.Parse(txtid.Text));
-                cmd.Parameters.AddWithValue("@Fullname", txtfullname.Text);
-                cmd.Parameters.AddWithValue("@Age", int.Parse(txtage.Text));
-                cmd.Parameters.AddWithValue("@MOBile", txtmobile.Text);
+                                     //sdql commamd
+                           SqlCommand cmd = new SqlCommand(query, conn);   
+                              //reding
+                          cmd.Parameters.AddWithValue("@StdId", int.Parse(txtid.Text));
+                          cmd.Parameters.AddWithValue("@Fullname", txtfullname.Text);
+                          cmd.Parameters.AddWithValue("@Age", int.Parse(txtage.Text));
+                          cmd.Parameters.AddWithValue("@MOBile", txtmobile.Text);
 
 
-                //exute query//
+            
+                                 //  Execute
+                                 int result = cmd.ExecuteNonQuery();
 
-                //cmd.ExecuteNonQuery();
-
-
-                //  Execute
-                int result = cmd.ExecuteNonQuery();
-
-                // Close Connection
-                conn.Close();
-
-                //  Check Result
-                if (result > 0)
-                {
-                    MessageBox.Show("Update Successfully!");
-
-                    // Refresh DataGridView
-                    btnread_Click(sender, e);
-                }
-                else
-                {
-                    MessageBox.Show("Student ID Not Found!");
-                }
+                               // Close Connection
+                                conn.Close();
+ 
+                              MessageBox.Show("Update walagy guleysatay");
+         
+            
 
 
-
-            }
+                     }
             catch (Exception ex) { 
                 MessageBox.Show(ex.Message);    
             
@@ -197,17 +181,9 @@ namespace CRUD_CA242
                 //close
                 conn.Close();
 
-                if (result > 0)
-                {
-                    MessageBox.Show("sucess updated");
-                    btnread_Click(sender, e);
+             
+                    MessageBox.Show("delete walagu guleystay");
 
-
-                }
-                else
-                {
-                    MessageBox.Show("id lama helin wali");
-                }
 
             }
             catch (Exception ex)
