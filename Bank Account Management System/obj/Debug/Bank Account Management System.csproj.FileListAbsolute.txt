@@ -1,0 +1,22 @@
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.exe.config
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.exe
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.pdb
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.AssemblyReference.cache
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\obj\Debug\Bank_Account_Management_System.Form1.resources
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\obj\Debug\Bank_Account_Management_System.Properties.Resources.resources
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.GenerateResource.cache
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.CoreCompileInputs.cache
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.exe
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.pdb
+C:\Users\4RT4N POI\Documents\C# Folder After Midterm\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.exe.config
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.exe.config
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.exe
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\bin\Debug\Bank Account Management System.pdb
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.AssemblyReference.cache
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.exe.config
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\obj\Debug\Bank_Account_Management_System.Form1.resources
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\obj\Debug\Bank_Account_Management_System.Properties.Resources.resources
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.GenerateResource.cache
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.exe
+C:\Users\hp\Downloads\Bank Account Management System\Bank Account Management System\obj\Debug\Bank Account Management System.pdb
